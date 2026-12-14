@@ -1,0 +1,25 @@
+======================================================================
+SEM TELEFONE — CLIENTES INATIVOS
+Gerado em: 2026-10-16T20:35:18
+======================================================================
+
+Clientes sem telefone cadastrado. Cadastrar antes de disparar campanha.
+Ordenado por valor histórico (maior primeiro).
+
+  ID 9501    |  MARIANA COSTA PEREIRA                       |  Inativo longo    |   123 dias  |  R$   5,280.00
+  ID 9502    |  BEATRIZ NOGUEIRA                            |  Inativo longo    |   301 dias  |  R$   3,190.00
+  ID 9503    |  RENATA VASCONCELOS                          |  Inativo longo    |   170 dias  |  R$   2,940.50
+  ID 9504    |  MARGRIET VAN DER BERG                       |  Inativo longo    |   195 dias  |  R$   2,710.80
+  ID 9505    |  DANIELA RIBEIRO                             |  Inativo longo    |   184 dias  |  R$   2,340.00
+  ID 9506    |  RAFAEL MENDES                               |  Inativo longo    |   149 dias  |  R$   1,490.00
+  ID 9507    |  FERNANDA OLIVEIRA                           |  Inativo longo    |   203 dias  |  R$   1,285.00
+  ID 9508    |  MONICA ALMEIDA AMIGA BRUNO                  |  Inativo curto    |   106 dias  |  R$     940.00
+  ID 9509    |  ERIC CARDOSO                                |  Inativo longo    |   321 dias  |  R$     690.00
+  
+----------------------------------------------------------------------
+TOTAL: 27 clientes sem telefone
+
+----------------------------------------------------------------------
+Aviso: Nomes, IDs e valores alterados para dados fictícios visando a
+preservação de dados reais e privacidade para publicação.
+----------------------------------------------------------------------

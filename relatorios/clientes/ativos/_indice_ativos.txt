@@ -1,0 +1,17 @@
+ID       | Nome                           | Telefone        | Última       | Dias |     R$ total | Fidelidade
+--------------------------------------------------------------------------------------------------------------
+35       | AGROVALE COMERCIAL E SERVICOS  | 1938001122.0    | 2026-10-13   |    3 |    36,840.00 | Fiel
+6006     | LETICIA ALMEIDA CARVALHO       | 19974001122.0   | 2026-10-13   |    3 |    31,224.00 | Fiel
+5887     | RAFAEL AUGUSTO FERREIRA        | 19997002233.0   | 2026-10-13   |    3 |    31,017.00 | Fiel
+6026     | LUCAS VAN DER BERG             | (sem telefone)  | 2026-10-13   |    3 |    27,229.00 | Fiel
+236      | ISABELA MENDES SOUZA           | 19996003344.0   | 2026-10-13   |    3 |    18,607.04 | Fiel
+5133     | VANESSA KROON                  | 19993004455.0   | 2026-10-13   |    3 |    17,333.00 | Fiel
+661      | CAROLINA DE MORAIS             | 19983005566.0   | 2026-10-06   |   10 |    15,812.00 | Fiel
+5876     | EDUARDO CAMPOS                 | 19999006677.0   | 2026-10-13   |    3 |    13,900.00 | Fiel
+6059     | PATRICIA HOFFMANN               | 19996007788.0   | 2026-09-29   |   17 |    12,748.00 | Fiel
+6091     | SONIA APARECIDA RIBEIRO        | 21994008899.0   | 2026-10-10   |    6 |    12,609.00 | Fiel
+221      | HELENA DA SILVA NOGUEIRA       | 19996009900.0   | 2026-09-30   |   16 |    12,459.43 | Fiel
+6300     | MARIANA LIMA                   | 19994001234.0   | 2026-10-13   |    3 |    12,013.00 | Fiel
+478      | NATALIA SANTOS OLIVEIRA        | 19999005678.0   | 2026-10-13   |    3 |    12,006.00 | Fiel
+--------------------------------------------------------------------------------------------------------------
+Aviso: Nomes e telefones alterados para dados fictícios visando a preservação de dados.

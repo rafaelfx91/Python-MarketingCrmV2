@@ -1,0 +1,278 @@
+DUMP DE FORMATO — CAMPANHA DA SEMANA
+pasta: /home/camaleao/Desktop/Python-MarketingCRM/relatorios/campanha
+
+
+==============================================================================
+ARQUIVO: ativos_semana.txt
+==============================================================================
+
+caminho : /home/camaleao/Desktop/Python-MarketingCRM/relatorios/campanha/ativos_semana.txt
+linhas  : 1368
+
+
+==============================================================================
+ativos_semana.txt — PRIMEIRAS 60 LINHAS
+==============================================================================
+
+    1 | ======================================================================
+    2 | CAMPANHA DA SEMANA — CLIENTES ATIVOS
+    3 | Gerado em: 2026-10-16T20:35:18
+    4 | ======================================================================
+    5 | 
+    6 | === DOMINGO 11/10 ===
+    7 | 
+    8 |   MARINA ALMEIDA   (19) 99100-1122
+    9 |     ID 9101  |  Ativo (17 dias sem comprar)
+   10 |     Favorito dele no cardápio: PICANHA AO ALHO INDIVIDUAL
+   11 |     Também gosta: MORANGO CRAVEJADO NO POTE
+   12 |     Oferta: aviso simples
+   13 |     Mensagem: "Oi Marina! Hoje tem PICANHA AO ALHO INDIVIDUAL. Te espero!"
+   14 | 
+   15 |   LUCAS FERREIRA COSTA   (19) 99200-2233
+   16 |     ID 9102  |  Ativo (3 dias sem comprar)
+   17 |     Favorito dele no cardápio: PICANHA AO ALHO INDIVIDUAL
+   18 |     Oferta: aviso simples
+   19 |     Mensagem: "Oi Lucas! Hoje tem PICANHA AO ALHO INDIVIDUAL. Te espero!"
+   20 | 
+   21 |   BEATRIZ SOUZA LIMA   (19) 99300-3344
+   22 |     ID 9103  |  Ativo (17 dias sem comprar)
+   23 |     Favorito dele no cardápio: PICANHA AO ALHO INDIVIDUAL
+   24 |     Também gosta: BATATA FRITA M
+   25 |     Oferta: aviso simples
+   26 |     Mensagem: "Oi Beatriz! Hoje tem PICANHA AO ALHO INDIVIDUAL. Te espero!"
+   27 | 
+   28 |   RODRIGO NOGUEIRA   (19) 99400-4455
+   29 |     ID 9104  |  Ativo (6 dias sem comprar)
+   30 |     Favorito dele no cardápio: NHOQUE DA SORTE ( INDIVIDUAL )
+   31 |     Oferta: aviso simples
+   32 |     Mensagem: "Oi Rodrigo! Hoje tem NHOQUE DA SORTE ( INDIVIDUAL ). Te espero!"
+   33 | 
+   34 |   GUSTAVO SANTOS   (19) 99500-5566
+   35 |     ID 9105  |  Ativo (3 dias sem comprar)
+   36 |     Favorito dele no cardápio: PICANHA AO ALHO INDIVIDUAL
+   37 |     Também gosta: POTE FAROFA
+   38 |     Oferta: aviso simples
+   39 |     Mensagem: "Oi Gustavo! Hoje tem PICANHA AO ALHO INDIVIDUAL. Te espero!"
+   40 | 
+   41 |   HENRIQUE CARVALHO JUNIOR   (98) 99600-6677
+   42 |     ID 9106  |  Ativo (8 dias sem comprar)
+   43 |     Favorito dele no cardápio: PICANHA AO ALHO INDIVIDUAL
+   44 |     Também gosta: SALADA MISTA ALMOCO, POTE FAROFA 500 ML
+   45 |     Oferta: aviso simples
+   46 |     Mensagem: "Oi Henrique! Hoje tem PICANHA AO ALHO INDIVIDUAL. Te espero!"
+   47 | 
+   48 |   CAMILA ROCHA   (19) 99700-7788
+   49 |     ID 9107  |  Ativo (9 dias sem comprar)
+   50 |     Favorito dele no cardápio: FEIJOADA LITRO
+   51 |     Oferta: aviso simples
+   52 |     Mensagem: "Oi Camila! Hoje tem FEIJOADA LITRO. Te espero!"
+   53 | 
+   54 |   FELIPE MENDES   (13) 99800-8899
+   55 |     ID 9108  |  Ativo (11 dias sem comprar)
+   56 |     Favorito dele no cardápio: NHOQUE DA SORTE ( INDIVIDUAL )
+   57 |     Oferta: aviso simples
+   58 |     Mensagem: "Oi Felipe! Hoje tem NHOQUE DA SORTE ( INDIVIDUAL ). Te espero!"
+   59 | 
+   60 |   ANDRE CARDOSO   (19) 99900-9900
+
+
+==============================================================================
+ativos_semana.txt — ÚLTIMAS 40 LINHAS (a partir da 1329)
+==============================================================================
+
+ 1329 | 
+ 1330 |   ISABELA RIBEIRO GUEDES   (19) 99111-1201
+ 1331 |     ID 9311  |  Ativo (17 dias sem comprar)
+ 1332 |     Favorito dele no cardápio: MIGNON AO MOLHO MADEIRA - INDIVIDUAL
+ 1333 |     Oferta: aviso simples
+ 1334 |     Mensagem: "Oi Isabela! Hoje tem MIGNON AO MOLHO MADEIRA - INDIVIDUAL. Te espero!"
+ 1335 | 
+ 1336 |   TANIA MARTINS   (19) 99222-1202
+ 1337 |     ID 9312  |  Ativo (34 dias sem comprar)
+ 1338 |     Favorito dele no cardápio: STROGONOFF DE FILÉ MIGNON (FAMILIAR P/2)
+ 1339 |     Oferta: aviso simples
+ 1340 |     Mensagem: "Oi Tania! Hoje tem STROGONOFF DE FILÉ MIGNON (FAMILIAR P/2). Te espero!"
+ 1341 | 
+ 1342 |   SABRINA OLIVEIRA   (19) 99333-1203
+ 1343 |     ID 9313  |  Ativo (6 dias sem comprar)
+ 1344 |     Favorito dele no cardápio: MIGNON AO MOLHO MADEIRA - INDIVIDUAL
+ 1345 |     Oferta: aviso simples
+ 1346 |     Mensagem: "Oi Sabrina! Hoje tem MIGNON AO MOLHO MADEIRA - INDIVIDUAL. Te espero!"
+ 1347 | 
+ 1348 |   LETICIA TEIXEIRA   (19) 98444-1204
+ 1349 |     ID 9314  |  Ativo (13 dias sem comprar)
+ 1350 |     Favorito dele no cardápio: MIGNON AO MOLHO MADEIRA - INDIVIDUAL
+ 1351 |     Oferta: aviso simples
+ 1352 |     Mensagem: "Oi Leticia! Hoje tem MIGNON AO MOLHO MADEIRA - INDIVIDUAL. Te espero!"
+ 1353 | 
+ 1354 |   KARIN S. BARBOSA   (19) 99555-1205
+ 1355 |     ID 9315  |  Ativo (20 dias sem comprar)
+ 1356 |     Favorito dele no cardápio: MIGNON AO MOLHO MADEIRA - INDIVIDUAL
+ 1357 |     Oferta: aviso simples
+ 1358 |     Mensagem: "Oi Karin! Hoje tem MIGNON AO MOLHO MADEIRA - INDIVIDUAL. Te espero!"
+ 1359 | 
+ 1360 |   ELAINE CAMPOS   (19) 98666-1206
+ 1361 |     ID 9316  |  Ativo (20 dias sem comprar)
+ 1362 |     Favorito dele no cardápio: MIGNON AO MOLHO MADEIRA - INDIVIDUAL
+ 1363 |     Oferta: aviso simples
+ 1364 |     Mensagem: "Oi Elaine! Hoje tem MIGNON AO MOLHO MADEIRA - INDIVIDUAL. Te espero!"
+ 1365 | 
+ 1366 | 
+ 1367 | ----------------------------------------------------------------------
+ 1368 | TOTAL: 211 clientes
+
+
+==============================================================================
+ativos_semana.txt — 1º 'também' na linha 11  (contexto 1..22)
+==============================================================================
+
+    1 | ======================================================================
+    2 | CAMPANHA DA SEMANA — CLIENTES ATIVOS
+    3 | Gerado em: 2026-10-16T20:35:18
+    4 | ======================================================================
+    5 | 
+    6 | === DOMINGO 11/10 ===
+    7 | 
+    8 |   MARINA ALMEIDA   (19) 99100-1122
+    9 |     ID 9101  |  Ativo (17 dias sem comprar)
+   10 |     Favorito dele no cardápio: PICANHA AO ALHO INDIVIDUAL
+   11 |     Também gosta: MORANGO CRAVEJADO NO POTE
+   12 |     Oferta: aviso simples
+   13 |     Mensagem: "Oi Marina! Hoje tem PICANHA AO ALHO INDIVIDUAL. Te espero!"
+   14 | 
+   15 |   LUCAS FERREIRA COSTA   (19) 99200-2233
+   16 |     ID 9102  |  Ativo (3 dias sem comprar)
+   17 |     Favorito dele no cardápio: PICANHA AO ALHO INDIVIDUAL
+   18 |     Oferta: aviso simples
+   19 |     Mensagem: "Oi Lucas! Hoje tem PICANHA AO ALHO INDIVIDUAL. Te espero!"
+   20 | 
+   21 |   BEATRIZ SOUZA LIMA   (19) 99300-3344
+   22 |     ID 9103  |  Ativo (17 dias sem comprar)
+
+[.] ativos_semana.txt: nenhuma linha com 'sem telefone'
+
+
+==============================================================================
+ativos_semana.txt — LINHAS-MARCADORAS (índices)
+==============================================================================
+
+=== (dia)          ->    7 ocorrências  | primeiras 5: [6, 264, 459, 722, 897]
+ID                 ->  211 ocorrências  | primeiras 5: [9, 16, 22, 29, 35]
+Favorito dele      ->  211 ocorrências  | primeiras 5: [10, 17, 23, 30, 36]
+Favorita dela      ->    0 ocorrências  | primeiras 5: []
+Favoritos          ->  211 ocorrências  | primeiras 5: [10, 17, 23, 30, 36]
+Também             ->   74 ocorrências  | primeiras 5: [11, 24, 37, 44, 63]
+Inativo            ->    0 ocorrências  | primeiras 5: []
+Ativo              ->  211 ocorrências  | primeiras 5: [9, 16, 22, 29, 35]
+(sem telefone)     ->    0 ocorrências  | primeiras 5: []
+vazio              ->  226 ocorrências  | primeiras 5: [5, 7, 14, 20, 27]
+
+
+==============================================================================
+ARQUIVO: inativos_semana.txt
+==============================================================================
+
+caminho : /home/camaleao/Desktop/Python-MarketingCRM/relatorios/campanha/inativos_semana.txt
+linhas  : 1060
+
+
+==============================================================================
+inativos_semana.txt — PRIMEIRAS 60 LINHAS
+==============================================================================
+
+    1 | ======================================================================
+    2 | CAMPANHA DA SEMANA — CLIENTES INATIVOS
+    3 | Gerado em: 2026-10-16T20:35:18
+    4 | ======================================================================
+    5 | 
+    6 | === DOMINGO 11/10 ===
+    7 | 
+    8 |   GABRIELA MORAES   (19) 98100-1301
+    9 |     ID 9501  |  Inativo curto (71 dias sem comprar)
+   10 |     Favorito dele no cardápio: NHOQUE DA SORTE ( INDIVIDUAL )
+   11 |     Oferta: aviso + desconto pequeno
+   12 |     Mensagem: "Oi Gabriela! Sentimos sua falta. Hoje tem NHOQUE DA SORTE ( INDIVIDUAL ) com 15% de desconto pra você. Válido só hoje!"
+   13 | 
+   14 |   OSVALDO PEREIRA FILHO   (19) 98200-1302
+   15 |     ID 9502  |  Inativo curto (76 dias sem comprar)
+   16 |     Favorito dele no cardápio: FEIJOADA LITRO
+   17 |     Oferta: aviso + desconto pequeno
+   18 |     Mensagem: "Oi Osvaldo! Sentimos sua falta. Hoje tem FEIJOADA LITRO com 15% de desconto pra você. Válido só hoje!"
+   19 | 
+   20 |   VALERIA ARAUJO   (19) 98300-1303
+   21 |     ID 9503  |  Inativo curto (112 dias sem comprar)
+   22 |     Favorito dele no cardápio: PICANHA AO ALHO INDIVIDUAL
+   23 |     Oferta: aviso + desconto pequeno
+   24 |     Mensagem: "Oi Valeria! Sentimos sua falta. Hoje tem PICANHA AO ALHO INDIVIDUAL com 15% de desconto pra você. Válido só hoje!"
+   25 | 
+   26 |   PATRICIA FREITAS   (19) 99400-1304
+   27 |     ID 9504  |  Inativo longo (141 dias sem comprar)
+   28 |     Favorito dele no cardápio: FEIJOADA LITRO
+   29 |     Oferta: combo com brinde
+   30 |     Mensagem: "Oi Patricia! Faz tempo que não te vemos. Hoje tem FEIJOADA LITRO e, se pedir, ganha uma sobremesa de brinde. Bora?"
+   31 | 
+   32 |   VIVIAN GONCALVES   (19) 99500-1305
+   33 |     ID 9505  |  Inativo longo (160 dias sem comprar)
+   34 |     Favorito dele no cardápio: PICANHA AO ALHO INDIVIDUAL
+   35 |     Também gosta: SALPICAO
+   36 |     Oferta: combo com brinde
+   37 |     Mensagem: "Oi Vivian! Faz tempo que não te vemos. Hoje tem PICANHA AO ALHO INDIVIDUAL e, se pedir, ganha uma sobremesa de brinde. Bora?"
+   38 | 
+   39 |   YARA DANTAS   (19) 99600-1306
+   40 |     ID 9506  |  Inativo curto (105 dias sem comprar)
+   41 |     Favorito dele no cardápio: FEIJOADA LITRO
+   42 |     Oferta: aviso + desconto pequeno
+   43 |     Mensagem: "Oi Yara! Sentimos sua falta. Hoje tem FEIJOADA LITRO com 15% de desconto pra você. Válido só hoje!"
+   44 | 
+   45 |   FATIMA PINTO MACEDO   (19) 99700-1307
+   46 |     ID 9507  |  Inativo longo (267 dias sem comprar)
+   47 |     Favorito dele no cardápio: PICANHA AO ALHO INDIVIDUAL
+   48 |     Oferta: combo com brinde
+   49 |     Mensagem: "Oi Fatima! Faz tempo que não te vemos. Hoje tem PICANHA AO ALHO INDIVIDUAL e, se pedir, ganha uma sobremesa de brinde. Bora?"
+   50 | 
+   51 |   CARMEN LUCIA CAVALCANTE   (19) 99800-1308
+   52 |     ID 9508  |  Inativo curto (48 dias sem comprar)
+   53 |     Favorito dele no cardápio: PICANHA AO ALHO INDIVIDUAL
+   54 |     Oferta: aviso + desconto pequeno
+   55 |     Mensagem: "Oi Carmen! Sentimos sua falta. Hoje tem PICANHA AO ALHO INDIVIDUAL com 15% de desconto pra você. Válido só hoje!"
+   56 | 
+   57 |   MARCELO DE CARVALHO LOPES   (19) 97900-1309
+   58 |     ID 9509  |  Inativo curto (48 dias sem comprar)
+   59 |     Favorito dele no cardápio: PICANHA AO ALHO INDIVIDUAL
+   60 |     Também gosta: SALADA MISTA ALMOCO
+
+
+==============================================================================
+inativos_semana.txt — ÚLTIMAS 40 LINHAS (a partir da 1021)
+==============================================================================
+
+ 1021 | 
+ 1022 |   AMANDA AGOSTINHO ESTEVES   (11) 99112-1401
+ 1023 |     ID 9663  |  Inativo curto (78 dias sem comprar)
+ 1024 |     Favorito dele no cardápio: MIGNON AO MOLHO MADEIRA - INDIVIDUAL
+ 1025 |     Oferta: aviso + desconto pequeno
+ 1026 |     Mensagem: "Oi Amanda! Sentimos sua falta. Hoje tem MIGNON AO MOLHO MADEIRA - INDIVIDUAL com 15% de desconto pra você. Válido só hoje!"
+ 1027 | 
+ 1028 |   DANIEL   (11) 99223-1402
+ 1029 |     ID 9664  |  Inativo longo (258 dias sem comprar)
+ 1030 |     Favorito dele no cardápio: MIGNON AO MOLHO MADEIRA - INDIVIDUAL
+ 1031 |     Oferta: combo com brinde
+ 1032 |     Mensagem: "Oi Daniel! Faz tempo que não te vemos. Hoje tem MIGNON AO MOLHO MADEIRA - INDIVIDUAL e, se pedir, ganha uma sobremesa de brinde. Bora?"
+ 1033 | 
+ 1034 |   LUANA XAVIER   (19) 97334-1403
+ 1035 |     ID 9665  |  Inativo curto (92 dias sem comprar)
+ 1036 |     Favorito dele no cardápio: MIGNON AO MOLHO MADEIRA - INDIVIDUAL
+ 1037 |     Oferta: aviso + desconto pequeno
+ 1038 |     Mensagem: "Oi Luana! Sentimos sua falta. Hoje tem MIGNON AO MOLHO MADEIRA - INDIVIDUAL com 15% de desconto pra você. Válido só hoje!"
+ 1039 | 
+ 1040 |   CAROLINA SENATORE   (19) 99445-1404
+ 1041 |     ID 9666  |  Inativo longo (337 dias sem comprar)
+ 1042 |     Favorito dele no cardápio: MIGNON AO MOLHO MADEIRA - INDIVIDUAL
+ 1043 |     Oferta: combo com brinde
+ 1044 |     Mensagem: "Oi Carolina! Faz tempo que não te vemos. Hoje tem MIGNON AO MOLHO MADEIRA - INDIVIDUAL e, se pedir, ganha uma sobremesa de brinde. Bora?"
+ 1045 | 
+ 1046 |   FREDERICO   (19) 99556-1405
+ 1047 |     ID 9667  |  Inativo curto (69 dias sem comprar)
+ 1048 |     Favorito dele no cardápio: STROGONOFF DE FILÉ MIGNON (FAMILIAR P/2)
+ 1049 |     Oferta: aviso + desconto pequeno
+ 10

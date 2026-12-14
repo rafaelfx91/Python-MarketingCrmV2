@@ -1,0 +1,25 @@
+======================================================================
+SEM TELEFONE — CLIENTES ATIVOS
+Gerado em: 2026-10-16T20:35:18
+======================================================================
+
+Clientes sem telefone cadastrado. Cadastrar antes de disparar campanha.
+Ordenado por valor histórico (maior primeiro).
+
+  ID 9401    |  LUCAS VAN DER BERG                        |  Ativo            |     3 dias  |  R$  24,850.00
+  ID 9402    |  CAMILA MONTEIRO                           |  Ativo            |     8 dias  |  R$  10,920.50
+  ID 9403    |  LARISSA MENDES ROCHA                      |  Ativo            |     8 dias  |  R$   5,840.00
+  ID 9404    |  MARIANA ALMEIDA                           |  Ativo            |    25 dias  |  R$   2,710.00
+  ID 9405    |  GABRIELA NOGUEIRA                         |  Ativo            |    16 dias  |  R$   2,690.00
+  ID 9406    |  RAQUEL CARDOSO                            |  Ativo            |     3 dias  |  R$   2,580.00
+  ID 9407    |  TERESA VASCONCELOS                        |  Ativo            |     9 dias  |  R$   2,310.00
+  ID 9408    |  SILVIO FERREIRA                           |  Ativo            |    31 dias  |  R$   1,050.00
+ 
+----------------------------------------------------------------------
+TOTAL: 22 clientes sem telefone
+  ID 9409    |  ALINE DE PAULA                            |  Ativo            |    14 dias  |  R$   1,890.00
+
+----------------------------------------------------------------------
+Aviso: Nomes, IDs e valores alterados para dados fictícios visando a
+preservação de dados reais e privacidade para publicação.
+----------------------------------------------------------------------

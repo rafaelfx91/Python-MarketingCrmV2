@@ -1,0 +1,327 @@
+========================================================================
+TUTORIAL COMPLETO — PYTHON-MARKETINGCRM
+Do zero ao cardápio + relatório de clientes + campanha
+========================================================================
+
+
+========================================================================
+PARTE 1 — AMBIENTE PYTHON (uma vez só)
+========================================================================
+
+[1.1] Entrar na pasta do projeto
+-----------------------------------------------------------------------
+cd ~/Desktop/Python-MarketingCRM
+
+
+[1.2] Ativar a venv
+-----------------------------------------------------------------------
+source .venv/bin/activate
+
+O prompt precisa ficar com (.venv) na frente.
+
+
+[1.3] Instalar dependências Python
+-----------------------------------------------------------------------
+pip install sqlalchemy pymysql pandas
+
+
+[1.4] Congelar dependências (para outras máquinas)
+-----------------------------------------------------------------------
+pip freeze > requirements.txt
+
+
+[1.5] Conferir arquivos essenciais
+-----------------------------------------------------------------------
+ls -la config.py db.py filtros_produto.py \
+       planejador_cardapio.py cliente_relatorio.py campanha_semana.py
+
+Precisa aparecer os 6.
+
+
+========================================================================
+PARTE 2 — MYSQL NO LINUX (uma vez só)
+========================================================================
+
+[2.1] Instalar MySQL
+-----------------------------------------------------------------------
+sudo apt update
+sudo apt install mysql-server
+
+
+[2.2] Iniciar e habilitar no boot
+-----------------------------------------------------------------------
+sudo systemctl enable mysql
+sudo systemctl start mysql
+
+
+[2.3] Confirmar que está rodando
+-----------------------------------------------------------------------
+sudo systemctl status mysql
+
+Precisa mostrar: active (running)
+
+
+[2.4] Ver em qual porta está escutando
+-----------------------------------------------------------------------
+sudo ss -tlnp | grep mysql
+
+Normalmente: 127.0.0.1:3306
+
+
+[2.5] Criar banco e usuário
+-----------------------------------------------------------------------
+sudo mysql
+
+Dentro do MySQL, colar:
+
+CREATE DATABASE IF NOT EXISTS simplesolution_pravc
+  CHARACTER SET utf8mb4;
+CREATE USER IF NOT EXISTS 'root'@'localhost'
+  IDENTIFIED BY '123';
+GRANT ALL PRIVILEGES ON simplesolution_pravc.*
+  TO 'root'@'localhost';
+FLUSH PRIVILEGES;
+EXIT;
+
+
+[2.6] Importar dump (SE você tiver o arquivo .sql)
+-----------------------------------------------------------------------
+mysql -u root -p simplesolution_pravc < /caminho/do/dump.sql
+
+
+[2.7] Ajustar config.py
+-----------------------------------------------------------------------
+Confirme:
+
+database = "simplesolution_pravc"
+host     = "localhost"
+port     = 3306
+user     = "root"
+password = "123"
+
+Se o passo [2.4] mostrou outra porta, troque o port.
+
+
+========================================================================
+PARTE 3 — VALIDAR CONEXÃO (sempre que trocar de máquina)
+========================================================================
+
+[3.1] Testar se o Python conecta no banco
+-----------------------------------------------------------------------
+python -c "from db import build_engine; from sqlalchemy import text; \
+e=build_engine(); print(e.connect().execute(text('SELECT 1')).scalar())"
+
+Saída esperada: 1
+Se der erro, PARAR e corrigir antes de seguir.
+
+
+========================================================================
+PARTE 4 — PIPELINE BASE (agregados + relatórios)
+========================================================================
+
+[4.1] Rodar tudo
+-----------------------------------------------------------------------
+python main.py
+
+Saída esperada:
+[1/4] Agregando...
+[2/4] Relatorio 90d...
+[3/4] Relatorio anual...
+[4/4] Overview do agente...
+[OK] Concluido.
+
+
+[4.2] Conferir arquivos gerados
+-----------------------------------------------------------------------
+ls -la relatorios/
+
+Deve ter:
+  relatorio_vendas_90d.txt
+  relatorio_estrategico_anual.txt
+  overview_agente.txt
+
+
+========================================================================
+PARTE 5 — CARDÁPIO DA SEMANA
+========================================================================
+
+[5.1] Primeira vez do mês (com reset)
+-----------------------------------------------------------------------
+python planejador_cardapio.py \
+  --mes 2026-10 \
+  --data-inicio 2026-10-11 \
+  --reset
+
+Gera:
+  relatorios/cardapio_semana.txt
+  relatorios/cardapio_estruturado.json
+  relatorios/cardapio_semana.json (estado interno)
+
+
+[5.2] Ler o cardápio
+-----------------------------------------------------------------------
+cat relatorios/cardapio_semana.txt
+
+
+[5.3] Semana seguinte, mesmo mês (não repete pratos)
+-----------------------------------------------------------------------
+python planejador_cardapio.py --mes 2026-10
+
+
+[5.4] Novo mês (libera tudo de novo)
+-----------------------------------------------------------------------
+python planejador_cardapio.py --mes 2026-11 --reset
+
+
+========================================================================
+PARTE 6 — RELATÓRIO DE CLIENTES
+========================================================================
+
+[6.1] Rodar (primeira vez ou após mudança de regra)
+-----------------------------------------------------------------------
+python cliente_relatorio.py --forcar
+
+
+[6.2] Rodar (execução normal — só escreve o que mudou)
+-----------------------------------------------------------------------
+python cliente_relatorio.py
+
+
+[6.3] Forçar snapshot do dia
+-----------------------------------------------------------------------
+python cliente_relatorio.py --snapshot
+
+
+[6.4] Onde ver a saída
+-----------------------------------------------------------------------
+relatorios/clientes/ativos/       -> 1 txt por cliente ativo
+relatorios/clientes/inativos/     -> 1 txt por cliente inativo
+relatorios/clientes/ativos/_indice_ativos.txt
+relatorios/clientes/inativos/_indice_inativos.txt
+relatorios/clientes/snapshots/    -> cópia histórica semanal
+
+
+[6.5] Ler 1 cliente específico
+-----------------------------------------------------------------------
+cat relatorios/clientes/ativos/11_marina_macarini.txt
+
+
+========================================================================
+PARTE 7 — CAMPANHA DA SEMANA
+========================================================================
+
+[7.1] Rodar
+-----------------------------------------------------------------------
+python campanha_semana.py
+
+Gera 4 arquivos em relatorios/campanha/:
+  ativos_semana.txt
+  inativos_semana.txt
+  sem_telefone_ativos.txt
+  sem_telefone_inativos.txt
+
+
+[7.2] Ler o relatório de ativos
+-----------------------------------------------------------------------
+cat relatorios/campanha/ativos_semana.txt
+
+
+[7.3] Ler o relatório de inativos
+-----------------------------------------------------------------------
+cat relatorios/campanha/inativos_semana.txt
+
+
+[7.4] Ler o relatório de sem telefone
+-----------------------------------------------------------------------
+cat relatorios/campanha/sem_telefone_ativos.txt
+
+
+========================================================================
+PARTE 8 — DIAGNÓSTICO (quando algo parecer errado)
+========================================================================
+
+[8.1] Listar tabelas do banco
+-----------------------------------------------------------------------
+python -c "from db import build_engine; from sqlalchemy import text; \
+e=build_engine(); [print(' -', r[0]) for r in \
+e.connect().execute(text('SHOW TABLES'))]"
+
+
+[8.2] Ver estrutura do schema (gera txt)
+-----------------------------------------------------------------------
+python db_introspect.py
+
+
+========================================================================
+ARGUMENTOS — REFERÊNCIA RÁPIDA
+========================================================================
+
+planejador_cardapio.py
+
+  --mes YYYY-MM             (OBRIGATÓRIO)
+                            Mês alvo. Busca produtos que venderam nesse
+                            mesmo mês em anos anteriores.
+                            Ex: --mes 2026-10
+
+  --data-inicio YYYY-MM-DD  (OPCIONAL)
+                            Domingo de início da semana. Precisa ser
+                            domingo. Se omitido, pega o próximo domingo.
+
+  --reset                   (OPCIONAL)
+                            Limpa histórico de pratos usados.
+
+
+cliente_relatorio.py
+
+  --forcar                  (OPCIONAL)
+                            Reescreve TODOS os txt. Use após mudança
+                            de regra.
+
+  --snapshot                (OPCIONAL)
+                            Força snapshot do dia, mesmo se não for
+                            segunda-feira.
+
+
+campanha_semana.py
+
+  (sem argumentos)          Roda direto, lê o cardápio atual e cruza
+                            com todos os clientes.
+
+
+EXEMPLOS:
+
+  # Cardápio da semana de 11/10 (domingo)
+  python planejador_cardapio.py --mes 2026-10 --data-inicio 2026-10-11 --reset
+
+  # Cardápio da semana seguinte
+  python planejador_cardapio.py --mes 2026-10
+
+  # Novo mês
+  python planejador_cardapio.py --mes 2026-11 --reset
+
+  # Regenerar todos os clientes (após mudança de regra)
+  python cliente_relatorio.py --forcar
+
+  # Campanha da semana (após ter cardápio + clientes atualizados)
+  python campanha_semana.py
+
+
+========================================================================
+ORDEM RESUMIDA (colar num papel)
+========================================================================
+
+  1. cd ~/Desktop/Python-MarketingCRM
+  2. source .venv/bin/activate
+  3. sudo systemctl start mysql
+  4. python main.py
+  5. python planejador_cardapio.py --mes 2026-10 --data-inicio 2026-10-11
+  6. python cliente_relatorio.py
+  7. python campanha_semana.py
+  8. cat relatorios/cardapio_semana.txt
+     cat relatorios/campanha/ativos_semana.txt
+     cat relatorios/campanha/inativos_semana.txt
+
+
+========================================================================
+FIM
+========================================================================

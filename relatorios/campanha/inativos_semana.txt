@@ -1,0 +1,81 @@
+======================================================================
+CAMPANHA DA SEMANA — CLIENTES INATIVOS
+Gerado em: 2026-10-16T20:35:18
+======================================================================
+
+=== DOMINGO 11/10 ===
+
+  GABRIELA MORAES   (19) 99100-2101
+    ID 9901  |  Inativo curto (71 dias sem comprar)
+    Favorito dele no cardápio: NHOQUE DA SORTE ( INDIVIDUAL )
+    Oferta: aviso + desconto pequeno
+    Mensagem: "Oi Gabriela! Sentimos sua falta. Hoje tem NHOQUE DA SORTE ( INDIVIDUAL ) com 15% de desconto pra você. Válido só hoje!"
+
+  OSVALDO PEREIRA FILHO   (19) 99100-2102
+    ID 9902  |  Inativo curto (76 dias sem comprar)
+    Favorito dele no cardápio: FEIJOADA LITRO
+    Oferta: aviso + desconto pequeno
+    Mensagem: "Oi Osvaldo! Sentimos sua falta. Hoje tem FEIJOADA LITRO com 15% de desconto pra você. Válido só hoje!"
+
+  VALERIA ARAUJO   (19) 99100-2103
+    ID 9903  |  Inativo curto (112 dias sem comprar)
+    Favorito dele no cardápio: PICANHA AO ALHO INDIVIDUAL
+    Oferta: aviso + desconto pequeno
+    Mensagem: "Oi Valeria! Sentimos sua falta. Hoje tem PICANHA AO ALHO INDIVIDUAL com 15% de desconto pra você. Válido só hoje!"
+
+  PATRICIA FREITAS   (19) 99100-2104
+    ID 9904  |  Inativo longo (141 dias sem comprar)
+    Favorito dele no cardápio: FEIJOADA LITRO
+    Oferta: combo com brinde
+    Mensagem: "Oi Patricia! Faz tempo que não te vemos. Hoje tem FEIJOADA LITRO e, se pedir, ganha uma sobremesa de brinde. Bora?"
+
+  VIVIAN GONCALVES   (19) 99100-2105
+    ID 9905  |  Inativo longo (160 dias sem comprar)
+    Favorito dele no cardápio: PICANHA AO ALHO INDIVIDUAL
+    Também gosta: SALPICAO
+    Oferta: combo com brinde
+    Mensagem: "Oi Vivian! Faz tempo que não te vemos. Hoje tem PICANHA AO ALHO INDIVIDUAL e, se pedir, ganha uma sobremesa de brinde. Bora?"
+
+  YARA DANTAS   (19) 99100-2106
+    ID 9906  |  Inativo curto (105 dias sem comprar)
+    Favorito dele no cardápio: FEIJOADA LITRO
+    Oferta: aviso + desconto pequeno
+    Mensagem: "Oi Yara! Sentimos sua falta. Hoje tem FEIJOADA LITRO com 15% de desconto pra você. Válido só hoje!"
+
+  FATIMA PINTO MACEDO   (19) 99100-2107
+    ID 9907  |  Inativo longo (267 dias sem comprar)
+    Favorito dele no cardápio: PICANHA AO ALHO INDIVIDUAL
+    Oferta: combo com brinde
+    Mensagem: "Oi Fatima! Faz tempo que não te vemos. Hoje tem PICANHA AO ALHO INDIVIDUAL e, se pedir, ganha uma sobremesa de brinde. Bora?"
+
+  CARMEN LUCIA CAVALCANTE   (19) 99100-2108
+    ID 9908  |  Inativo curto (48 dias sem comprar)
+    Favorito dele no cardápio: PICANHA AO ALHO INDIVIDUAL
+    Oferta: aviso + desconto pequeno
+    Mensagem: "Oi Carmen! Sentimos sua falta. Hoje tem PICANHA AO ALHO INDIVIDUAL com 15% de desconto pra você. Válido só hoje!"
+
+  MARCELO DE CARVALHO LOPES   (19) 99100-2109
+    ID 9909  |  Inativo curto (48 dias sem comprar)
+    Favorito dele no cardápio: PICANHA AO ALHO INDIVIDUAL
+    Também gosta: SALADA MISTA ALMOCO
+    Oferta: aviso + desconto pequeno
+    Mensagem: "Oi Marcelo! Sentimos sua falta. Hoje tem PICANHA AO ALHO INDIVIDUAL com 15% de desconto pra você. Válido só hoje!"
+
+  CLAUDIO VAN DER LINDEN   (19) 99100-2110
+    ID 9910  |  Inativo curto (81 dias sem comprar)
+    Favorito dele no cardápio: PICANHA AO ALHO INDIVIDUAL
+    Também gosta: FIT. SALMÃO COM MARACUJÁ (INDIVIDUAL)
+    Oferta: aviso + desconto pequeno
+    Mensagem: "Oi Claudio! Sentimos sua falta. Hoje tem PICANHA AO ALHO INDIVIDUAL com 15% de desconto pra você. Válido só hoje!"
+
+  VANESSA MARTINS   (19) 99100-2111
+    ID 9911  |  Inativo curto (92 dias sem comprar)
+    Favorito dele no cardápio: FEIJOADA LITRO
+    Também gosta: CURAU CREMOSO
+    Oferta: aviso + desconto pequeno
+    Mensagem: "Oi Vanessa! Sentimos sua falta. Hoje tem FEIJOADA LITRO com 15% de desconto pra você. Válido só hoje!"
+
+----------------------------------------------------------------------
+Aviso: Nomes, telefones e IDs alterados para dados fictícios visando a
+preservação de dados reais e privacidade para publicação.
+----------------------------------------------------------------------

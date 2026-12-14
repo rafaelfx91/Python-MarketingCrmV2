@@ -1,0 +1,141 @@
+{
+  "mes_alvo": "2026-10",
+  "data_inicio": "2026-10-11",
+  "data_fim": "2026-10-17",
+  "gerado_em": "2026-10-16T20:31:01",
+  "dias": [
+    {
+      "dia_semana": "Domingo",
+      "data": "2026-10-11",
+      "data_br": "11/10",
+      "itens": [
+        {
+          "produto": "NHOQUE DA SORTE ( INDIVIDUAL )",
+          "fixo": false
+        },
+        {
+          "produto": "PICANHA AO ALHO INDIVIDUAL",
+          "fixo": false
+        },
+        {
+          "produto": "FEIJOADA LITRO",
+          "fixo": false
+        }
+      ]
+    },
+    {
+      "dia_semana": "Segunda",
+      "data": "2026-10-12",
+      "data_br": "12/10",
+      "itens": [
+        {
+          "produto": "MIGNON COM RISOTOFUNGHI",
+          "fixo": false
+        },
+        {
+          "produto": "POTE FRANGO DESFIADO 500ML",
+          "fixo": false
+        },
+        {
+          "produto": "SALMAO COM ALCAPARRAS",
+          "fixo": false
+        }
+      ]
+    },
+    {
+      "dia_semana": "Terça",
+      "data": "2026-10-13",
+      "data_br": "13/10",
+      "itens": [
+        {
+          "produto": "CALDO VERDE PORTUGUÊS 500 ML ( INDIVIDUAL )",
+          "fixo": false
+        },
+        {
+          "produto": "PANQUECA DE CARNE (INDIVIDUAL)",
+          "fixo": false
+        },
+        {
+          "produto": "SOPA DE LEGUMES ( 500 ML )",
+          "fixo": false
+        }
+      ]
+    },
+    {
+      "dia_semana": "Quarta",
+      "data": "2026-10-14",
+      "data_br": "14/10",
+      "itens": [
+        {
+          "produto": "FEIJOADA LITRO",
+          "fixo": true
+        },
+        {
+          "produto": "CANJA DE GALINHA",
+          "fixo": false
+        },
+        {
+          "produto": "SOPA DE LEGUMES COM CARNE 500ML  CONGELADO",
+          "fixo": false
+        }
+      ]
+    },
+    {
+      "dia_semana": "Quinta",
+      "data": "2026-10-15",
+      "data_br": "15/10",
+      "itens": [
+        {
+          "produto": "CHARUTO DE REPOLHO CONGELADO",
+          "fixo": false
+        },
+        {
+          "produto": "STROGONOFF DE FILÉ MIGNON ( INDIVIDUAL )",
+          "fixo": false
+        },
+        {
+          "produto": "SOPA DE TOMATE 500ML CONGELADO",
+          "fixo": false
+        }
+      ]
+    },
+    {
+      "dia_semana": "Sexta",
+      "data": "2026-10-16",
+      "data_br": "16/10",
+      "itens": [
+        {
+          "produto": "BOBO DE CAMARAO 500ML  CONGELADO",
+          "fixo": false
+        },
+        {
+          "produto": "SALADA FIT",
+          "fixo": false
+        },
+        {
+          "produto": "QUIBE COM QUEIJO 500ML (CONGELADO)",
+          "fixo": false
+        }
+      ]
+    },
+    {
+      "dia_semana": "Sábado",
+      "data": "2026-10-17",
+      "data_br": "17/10",
+      "itens": [
+        {
+          "produto": "STROGONOFF DE FILE MIGNON INDIVIDUAL",
+          "fixo": false
+        },
+        {
+          "produto": "STROGONOFF DE FILÉ MIGNON (FAMILIAR P/2)",
+          "fixo": false
+        },
+        {
+          "produto": "MIGNON AO MOLHO MADEIRA - INDIVIDUAL",
+          "fixo": false
+        }
+      ]
+    }
+  ]
+}

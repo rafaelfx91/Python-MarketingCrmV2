@@ -1,0 +1,424 @@
+============================================================
+RELATORIO DE VENDAS - ULTIMOS 90 DIAS
+Periodo: 2026-06-24T08:06:12 a 2026-09-21T08:06:12
+============================================================
+
+2026-06-25
+  Vendas.......: 54
+  Itens........: 132
+  Faturamento..: R$ 4,795.20
+  Ticket medio.: R$ 88.80
+
+2026-06-26
+  Vendas.......: 61
+  Itens........: 112
+  Faturamento..: R$ 4,440.80
+  Ticket medio.: R$ 72.80
+
+2026-06-27
+  Vendas.......: 34
+  Itens........: 68
+  Faturamento..: R$ 3,070.20
+  Ticket medio.: R$ 90.30
+
+2026-06-29
+  Vendas.......: 30
+  Itens........: 54
+  Faturamento..: R$ 2,292.00
+  Ticket medio.: R$ 76.40
+
+2026-06-30
+  Vendas.......: 61
+  Itens........: 98
+  Faturamento..: R$ 3,995.50
+  Ticket medio.: R$ 65.50
+
+2026-07-01
+  Vendas.......: 55
+  Itens........: 101
+  Faturamento..: R$ 3,415.50
+  Ticket medio.: R$ 62.10
+
+2026-07-02
+  Vendas.......: 66
+  Itens........: 121
+  Faturamento..: R$ 4,732.20
+  Ticket medio.: R$ 71.70
+
+2026-07-03
+  Vendas.......: 65
+  Itens........: 115
+  Faturamento..: R$ 4,738.50
+  Ticket medio.: R$ 72.90
+
+2026-07-04
+  Vendas.......: 46
+  Itens........: 88
+  Faturamento..: R$ 3,450.00
+  Ticket medio.: R$ 75.00
+
+2026-07-06
+  Vendas.......: 36
+  Itens........: 66
+  Faturamento..: R$ 2,336.40
+  Ticket medio.: R$ 64.90
+
+2026-07-07
+  Vendas.......: 86
+  Itens........: 141
+  Faturamento..: R$ 5,375.00
+  Ticket medio.: R$ 62.50
+
+2026-07-08
+  Vendas.......: 70
+  Itens........: 151
+  Faturamento..: R$ 5,516.00
+  Ticket medio.: R$ 78.80
+
+2026-07-10
+  Vendas.......: 58
+  Itens........: 113
+  Faturamento..: R$ 4,402.20
+  Ticket medio.: R$ 75.90
+
+2026-07-11
+  Vendas.......: 43
+  Itens........: 74
+  Faturamento..: R$ 3,315.30
+  Ticket medio.: R$ 77.10
+
+2026-07-13
+  Vendas.......: 51
+  Itens........: 81
+  Faturamento..: R$ 2,988.60
+  Ticket medio.: R$ 58.60
+
+2026-07-14
+  Vendas.......: 45
+  Itens........: 86
+  Faturamento..: R$ 3,573.00
+  Ticket medio.: R$ 79.40
+
+2026-07-15
+  Vendas.......: 62
+  Itens........: 112
+  Faturamento..: R$ 4,395.80
+  Ticket medio.: R$ 70.90
+
+2026-07-16
+  Vendas.......: 61
+  Itens........: 118
+  Faturamento..: R$ 4,050.40
+  Ticket medio.: R$ 66.40
+
+2026-07-17
+  Vendas.......: 63
+  Itens........: 114
+  Faturamento..: R$ 4,189.50
+  Ticket medio.: R$ 66.50
+
+2026-07-18
+  Vendas.......: 31
+  Itens........: 57
+  Faturamento..: R$ 2,731.10
+  Ticket medio.: R$ 88.10
+
+2026-07-20
+  Vendas.......: 58
+  Itens........: 115
+  Faturamento..: R$ 4,187.60
+  Ticket medio.: R$ 72.20
+
+2026-07-21
+  Vendas.......: 50
+  Itens........: 94
+  Faturamento..: R$ 3,520.00
+  Ticket medio.: R$ 70.40
+
+2026-07-22
+  Vendas.......: 62
+  Itens........: 112
+  Faturamento..: R$ 4,061.00
+  Ticket medio.: R$ 65.50
+
+2026-07-23
+  Vendas.......: 58
+  Itens........: 99
+  Faturamento..: R$ 4,158.60
+  Ticket medio.: R$ 71.70
+
+2026-07-24
+  Vendas.......: 62
+  Itens........: 110
+  Faturamento..: R$ 4,172.60
+  Ticket medio.: R$ 67.30
+
+2026-07-25
+  Vendas.......: 41
+  Itens........: 88
+  Faturamento..: R$ 4,907.70
+  Ticket medio.: R$ 119.70
+
+2026-07-27
+  Vendas.......: 58
+  Itens........: 114
+  Faturamento..: R$ 4,239.80
+  Ticket medio.: R$ 73.10
+
+2026-07-28
+  Vendas.......: 47
+  Itens........: 85
+  Faturamento..: R$ 3,398.10
+  Ticket medio.: R$ 72.30
+
+2026-07-29
+  Vendas.......: 57
+  Itens........: 114
+  Faturamento..: R$ 4,691.10
+  Ticket medio.: R$ 82.30
+
+2026-07-30
+  Vendas.......: 66
+  Itens........: 109
+  Faturamento..: R$ 4,290.00
+  Ticket medio.: R$ 65.00
+
+2026-07-31
+  Vendas.......: 62
+  Itens........: 114
+  Faturamento..: R$ 4,402.00
+  Ticket medio.: R$ 71.00
+
+2026-08-01
+  Vendas.......: 58
+  Itens........: 118
+  Faturamento..: R$ 5,104.00
+  Ticket medio.: R$ 88.00
+
+2026-08-03
+  Vendas.......: 34
+  Itens........: 72
+  Faturamento..: R$ 2,410.60
+  Ticket medio.: R$ 70.90
+
+2026-08-04
+  Vendas.......: 49
+  Itens........: 78
+  Faturamento..: R$ 3,057.60
+  Ticket medio.: R$ 62.40
+
+2026-08-05
+  Vendas.......: 58
+  Itens........: 97
+  Faturamento..: R$ 3,967.20
+  Ticket medio.: R$ 68.40
+
+2026-08-06
+  Vendas.......: 61
+  Itens........: 106
+  Faturamento..: R$ 3,922.30
+  Ticket medio.: R$ 64.30
+
+2026-08-07
+  Vendas.......: 50
+  Itens........: 83
+  Faturamento..: R$ 3,285.00
+  Ticket medio.: R$ 65.70
+
+2026-08-08
+  Vendas.......: 33
+  Itens........: 61
+  Faturamento..: R$ 2,501.40
+  Ticket medio.: R$ 75.80
+
+2026-08-10
+  Vendas.......: 40
+  Itens........: 73
+  Faturamento..: R$ 2,740.00
+  Ticket medio.: R$ 68.50
+
+2026-08-11
+  Vendas.......: 39
+  Itens........: 70
+  Faturamento..: R$ 2,815.80
+  Ticket medio.: R$ 72.20
+
+2026-08-12
+  Vendas.......: 68
+  Itens........: 125
+  Faturamento..: R$ 5,045.60
+  Ticket medio.: R$ 74.20
+
+2026-08-13
+  Vendas.......: 58
+  Itens........: 111
+  Faturamento..: R$ 4,152.80
+  Ticket medio.: R$ 71.60
+
+2026-08-14
+  Vendas.......: 68
+  Itens........: 123
+  Faturamento..: R$ 4,868.80
+  Ticket medio.: R$ 71.60
+
+2026-08-15
+  Vendas.......: 44
+  Itens........: 74
+  Faturamento..: R$ 3,511.20
+  Ticket medio.: R$ 79.80
+
+2026-08-17
+  Vendas.......: 37
+  Itens........: 62
+  Faturamento..: R$ 2,445.70
+  Ticket medio.: R$ 66.10
+
+2026-08-18
+  Vendas.......: 50
+  Itens........: 90
+  Faturamento..: R$ 3,595.00
+  Ticket medio.: R$ 71.90
+
+2026-08-19
+  Vendas.......: 40
+  Itens........: 72
+  Faturamento..: R$ 2,652.00
+  Ticket medio.: R$ 66.30
+
+2026-08-20
+  Vendas.......: 49
+  Itens........: 94
+  Faturamento..: R$ 3,596.60
+  Ticket medio.: R$ 73.40
+
+2026-08-21
+  Vendas.......: 48
+  Itens........: 90
+  Faturamento..: R$ 3,326.40
+  Ticket medio.: R$ 69.30
+
+2026-08-22
+  Vendas.......: 44
+  Itens........: 70
+  Faturamento..: R$ 3,286.80
+  Ticket medio.: R$ 74.70
+
+2026-08-24
+  Vendas.......: 52
+  Itens........: 112
+  Faturamento..: R$ 3,978.00
+  Ticket medio.: R$ 76.50
+
+2026-08-25
+  Vendas.......: 54
+  Itens........: 102
+  Faturamento..: R$ 3,834.00
+  Ticket medio.: R$ 71.00
+
+2026-08-26
+  Vendas.......: 50
+  Itens........: 120
+  Faturamento..: R$ 5,060.00
+  Ticket medio.: R$ 101.20
+
+2026-08-27
+  Vendas.......: 38
+  Itens........: 69
+  Faturamento..: R$ 2,800.60
+  Ticket medio.: R$ 73.70
+
+2026-08-28
+  Vendas.......: 61
+  Itens........: 117
+  Faturamento..: R$ 4,910.50
+  Ticket medio.: R$ 80.50
+
+2026-08-29
+  Vendas.......: 62
+  Itens........: 118
+  Faturamento..: R$ 5,108.80
+  Ticket medio.: R$ 82.40
+
+2026-08-31
+  Vendas.......: 37
+  Itens........: 91
+  Faturamento..: R$ 3,226.40
+  Ticket medio.: R$ 87.20
+
+2026-09-01
+  Vendas.......: 60
+  Itens........: 123
+  Faturamento..: R$ 4,728.00
+  Ticket medio.: R$ 78.80
+
+2026-09-02
+  Vendas.......: 54
+  Itens........: 112
+  Faturamento..: R$ 4,260.60
+  Ticket medio.: R$ 78.90
+
+2026-09-03
+  Vendas.......: 60
+  Itens........: 108
+  Faturamento..: R$ 3,912.00
+  Ticket medio.: R$ 65.20
+
+2026-09-04
+  Vendas.......: 64
+  Itens........: 122
+  Faturamento..: R$ 4,672.00
+  Ticket medio.: R$ 73.00
+
+2026-09-05
+  Vendas.......: 46
+  Itens........: 90
+  Faturamento..: R$ 4,811.60
+  Ticket medio.: R$ 104.60
+
+2026-09-08
+  Vendas.......: 58
+  Itens........: 126
+  Faturamento..: R$ 4,634.20
+  Ticket medio.: R$ 79.90
+
+2026-09-09
+  Vendas.......: 89
+  Itens........: 160
+  Faturamento..: R$ 6,256.70
+  Ticket medio.: R$ 70.30
+
+2026-09-10
+  Vendas.......: 51
+  Itens........: 116
+  Faturamento..: R$ 4,248.30
+  Ticket medio.: R$ 83.30
+
+2026-09-11
+  Vendas.......: 55
+  Itens........: 118
+  Faturamento..: R$ 5,197.50
+  Ticket medio.: R$ 94.50
+
+2026-09-12
+  Vendas.......: 61
+  Itens........: 116
+  Faturamento..: R$ 5,776.70
+  Ticket medio.: R$ 94.70
+
+2026-09-14
+  Vendas.......: 57
+  Itens........: 109
+  Faturamento..: R$ 4,178.10
+  Ticket medio.: R$ 73.30
+
+2026-09-15
+  Vendas.......: 67
+  Itens........: 150
+  Faturamento..: R$ 5,701.70
+  Ticket medio.: R$ 85.10
+
+2026-09-16
+  Vendas.......: 66
+  Itens........: 135
+  Faturamento..: R$ 4,870.80
+  Ticket medio.: R$ 73

@@ -1,0 +1,166 @@
+========================================================================
+COMANDOS DO PROJETO — PythonMarketing
+Agente IA / BI Marketing — ERP Build Solutions
+========================================================================
+
+ÍNDICE
+------
+1.  VALIDAÇÃO DE DADOS (rodar antes de avançar)
+2.  RELATÓRIOS — CONFERIR SAÍDA
+3.  AMBIENTE E ESTRUTURA
+4.  PIPELINE PRINCIPAL
+5.  DIAGNÓSTICO DE AMBIENTE
+6.  TESTES ISOLADOS
+7.  ORDEM RECOMENDADA DE USO
+
+
+========================================================================
+1. VALIDAÇÃO DE DADOS (rodar antes de avançar)
+========================================================================
+
+[1.1] Verificar agg_cliente_mes
+-----------------------------------------------------------------------
+python -c "from db import build_engine; from sqlalchemy import text; e=build_engine(); print('clientes:', e.connect().execute(text('SELECT COUNT(*) FROM agg_cliente_mes')).scalar()); print('compras min/avg/max:', e.connect().execute(text('SELECT MIN(qtd_compras), AVG(qtd_compras), MAX(qtd_compras) FROM agg_cliente_mes')).first()); print('faturamento total:', e.connect().execute(text('SELECT SUM(faturamento) FROM agg_cliente_mes')).scalar()); print('nomes nulos:', e.connect().execute(text('SELECT COUNT(*) FROM agg_cliente_mes WHERE cliente_nome IS NULL')).scalar())"
+
+
+[1.2] Total de vendas no período (cabeçalho)
+-----------------------------------------------------------------------
+python -c "from db import build_engine; from sqlalchemy import text; e=build_engine(); print(e.connect().execute(text(\"SELECT SUM(pdvLcto_VALORTOTAL) FROM pdvlcto_cad WHERE pdvLcto_DTEMISSAO BETWEEN '2025-09-22' AND '2026-09-21' AND pdvLcto_TIPO='V' AND pdvLcto_STATUS='C' AND pdvLcto_PREVENDA='N'\")).first())"
+
+
+[1.3] Onde estão as datas no banco (MIN/MAX/COUNT)
+-----------------------------------------------------------------------
+python -c "from db import build_engine; from sqlalchemy import text; e=build_engine(); print(e.connect().execute(text(\"SELECT MIN(pdvLcto_DTEMISSAO), MAX(pdvLcto_DTEMISSAO), COUNT(*) FROM pdvlcto_cad WHERE pdvLcto_TIPO='V' AND pdvLcto_STATUS='C' AND pdvLcto_PREVENDA='N'\")).first())"
+
+
+[1.4] Itens com VALORTOTAL nulo ou zero
+-----------------------------------------------------------------------
+python -c "from db import build_engine; from sqlalchemy import text; e=build_engine(); print(e.connect().execute(text(\"SELECT COUNT(*) total, SUM(CASE WHEN pdvProd_VALORTOTAL IS NULL THEN 1 ELSE 0 END) nulos, SUM(CASE WHEN pdvProd_VALORTOTAL = 0 THEN 1 ELSE 0 END) zeros FROM pdv_produto\")).first())"
+
+
+[1.5] Itens casando com vendas reais
+-----------------------------------------------------------------------
+python -c "from db import build_engine; from sqlalchemy import text; e=build_engine(); print(e.connect().execute(text(\"SELECT COUNT(*) FROM pdv_produto i INNER JOIN pdvlcto_cad v ON v.pdvLcto_ID = i.pdvProd_NROLCTOID WHERE v.pdvLcto_TIPO='V' AND v.pdvLcto_STATUS='C' AND v.pdvLcto_PREVENDA='N'\")).first())"
+
+
+========================================================================
+2. RELATÓRIOS — CONFERIR SAÍDA
+========================================================================
+
+[2.1] Overview do agente (arquivo inteiro)
+-----------------------------------------------------------------------
+Get-Content .\relatorios\overview_agente.txt
+
+
+[2.2] Relatório 90d (primeiras 40 linhas)
+-----------------------------------------------------------------------
+Get-Content .\relatorios\relatorio_vendas_90d.txt -TotalCount 40
+
+
+[2.3] Relatório estratégico anual (arquivo inteiro)
+-----------------------------------------------------------------------
+Get-Content .\relatorios\relatorio_estrategico_anual.txt
+
+
+========================================================================
+3. AMBIENTE E ESTRUTURA
+========================================================================
+
+[3.1] Listar arquivos do projeto
+-----------------------------------------------------------------------
+Get-ChildItem D:\PythonMarketing -Force | Select-Object Name, Mode
+
+
+[3.2] Confirmar onde está o config.py
+-----------------------------------------------------------------------
+Get-ChildItem D:\PythonMarketing -Recurse -Filter config.py
+
+
+[3.3] Listar tabelas do banco
+-----------------------------------------------------------------------
+python -c "from db import build_engine; from sqlalchemy import text; e=build_engine(); [print(' -', r[0]) for r in e.connect().execute(text('SHOW TABLES'))]"
+
+
+[3.4] Ativar venv
+-----------------------------------------------------------------------
+.\venv\Scripts\Activate.ps1
+
+
+========================================================================
+4. PIPELINE PRINCIPAL
+========================================================================
+
+[4.1] Executar tudo (agregação + relatórios)
+-----------------------------------------------------------------------
+python .\main.py
+
+
+========================================================================
+5. DIAGNÓSTICO DE AMBIENTE
+========================================================================
+
+[5.1] Serviço MySQL está rodando?
+-----------------------------------------------------------------------
+Get-Service | Where-Object { $_.Name -like "*mysql*" -or $_.DisplayName -like "*mysql*" }
+
+
+[5.2] Porta 3306 está escutando?
+-----------------------------------------------------------------------
+Test-NetConnection -ComputerName localhost -Port 3306
+
+
+[5.3] Porta 3309 está escutando? (a do seu ambiente)
+-----------------------------------------------------------------------
+Test-NetConnection -ComputerName localhost -Port 3309
+
+
+========================================================================
+6. TESTES ISOLADOS
+========================================================================
+
+[6.1] Testar conexão + import do config
+-----------------------------------------------------------------------
+python -c "import sys; sys.path.insert(0,'D:\\PythonMarketing'); import config; print(config.database, config.host, config.user, config.port)"
+
+
+[6.2] Introspecção do banco (gera aprendizagemBanco.txt)
+-----------------------------------------------------------------------
+python .\db_introspect.py
+
+
+========================================================================
+7. ORDEM RECOMENDADA DE USO
+========================================================================
+
+USO DIÁRIO (quando tudo já está configurado):
+-----------------------------------------------------------------------
+1. Ativar venv                    ->  [3.4]
+2. Rodar pipeline                 ->  [4.1]
+3. Conferir relatórios            ->  [2.1] [2.2] [2.3]
+
+QUANDO QUEBRAR CONEXÃO:
+-----------------------------------------------------------------------
+1. Checar serviço MySQL           ->  [5.1]
+2. Checar porta                   ->  [5.3]
+3. Testar conexão do Python       ->  [6.1]
+
+QUANDO OS NÚMEROS PARECEREM ERRADOS:
+-----------------------------------------------------------------------
+1. Validar agg_cliente_mes        ->  [1.1]
+2. Comparar cabeçalho x agregado  ->  [1.2]
+3. Checar datas no banco          ->  [1.3]
+4. Checar integridade dos itens   ->  [1.4] [1.5]
+
+PRÓXIMOS PASSOS DO PROJETO (ainda não construídos):
+-----------------------------------------------------------------------
+- rfm.py          -> cálculo de Recência, Frequência e Monetário
+- campanhas.py    -> regras de priorização e sugestão de campanhas
+- campanha_medicao.py -> ROI e taxa de resposta
+
+Para construir esses módulos, primeiro rodar [1.1] e colar a saída.
+Sem essa validação, qualquer análise seguinte herda erro da base.
+
+
+========================================================================
+FIM
+========================================================================

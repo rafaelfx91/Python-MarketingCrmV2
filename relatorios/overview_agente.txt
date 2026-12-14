@@ -1,0 +1,8 @@
+OVERVIEW DO AGENTE - MEMORIA DE NEGOCIO
+Gerado em: 2026-10-10
+--------------------------------------------------
+Faturamento total 12m..: R$ 1,360,405.07
+Vendas totais 12m......: 18364
+Melhor mes.............: %Y-%m (R$ 1,360,405.07)
+Pior mes...............: %Y-%m (R$ 1,360,405.07)
+Produto mais vendido...: (42) MARMITA TAMANHO P - 12214 un

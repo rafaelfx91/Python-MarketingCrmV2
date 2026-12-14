@@ -1,0 +1,88 @@
+======================================================================
+CARDÁPIO DA SEMANA — 2026-10
+Gerado em: 2026-10-16T20:31:01
+Início:    2026-10-11 (domingo)
+======================================================================
+
+[CONTEXTO — HORÁRIO DE PICO]
+  Faixa detectada: 6:45:10 até 21:15:40
+  Top 5 horários (por volume):
+    11h  ->  18420 vendas
+    10h  ->  17190 vendas
+    09h  ->  9840 vendas
+    12h  ->  8530 vendas
+    08h  ->  4915 vendas
+
+Domingo dia 11/10
+- NHOQUE DA SORTE ( INDIVIDUAL )    [afinidade do dia: R$ 0.00 | score total: R$ 1,420.50]
+- PICANHA AO ALHO INDIVIDUAL    [afinidade do dia: R$ 0.00 | score total: R$ 1,290.00]
+- FEIJOADA LITRO    [afinidade do dia: R$ 0.00 | score total: R$ 1,185.00]
+
+Segunda dia 12/10
+- MIGNON COM RISOTOFUNGHI    [afinidade do dia: R$ 380.00 | score total: R$ 920.00]
+- POTE FRANGO DESFIADO 500ML    [afinidade do dia: R$ 315.00 | score total: R$ 980.00]
+- SALMAO COM ALCAPARRAS    [afinidade do dia: R$ 240.00 | score total: R$ 1,045.00]
+
+Terça dia 13/10
+- CALDO VERDE PORTUGUÊS 500 ML ( INDIVIDUAL )    [afinidade do dia: R$ 890.00 | score total: R$ 410.00]
+- PANQUECA DE CARNE (INDIVIDUAL)    [afinidade do dia: R$ 710.00 | score total: R$ 710.00]
+- SOPA DE LEGUMES ( 500 ML )    [afinidade do dia: R$ 520.00 | score total: R$ 760.00]
+
+Quarta dia 14/10
+- FEIJOADA LITRO    (fixo)
+- CANJA DE GALINHA    [afinidade do dia: R$ 810.00 | score total: R$ 590.00]
+- SOPA DE LEGUMES COM CARNE 500ML  CONGELADO    [afinidade do dia: R$ 545.00 | score total: R$ 795.00]
+
+Quinta dia 15/10
+- CHARUTO DE REPOLHO CONGELADO    [afinidade do dia: R$ 430.00 | score total: R$ 715.00]
+- STROGONOFF DE FILÉ MIGNON ( INDIVIDUAL )    [afinidade do dia: R$ 215.00 | score total: R$ 960.00]
+- SOPA DE TOMATE 500ML CONGELADO    [afinidade do dia: R$ 175.00 | score total: R$ 1,015.00]
+
+Sexta dia 16/10
+- BOBO DE CAMARAO 500ML  CONGELADO    [afinidade do dia: R$ 310.00 | score total: R$ 610.00]
+- SALADA FIT    [afinidade do dia: R$ 150.00 | score total: R$ 635.00]
+- QUIBE COM QUEIJO 500ML (CONGELADO)    [afinidade do dia: R$ 160.00 | score total: R$ 585.00]
+
+Sábado dia 17/10
+- STROGONOFF DE FILE MIGNON INDIVIDUAL    [afinidade do dia: R$ 1,540.00 | score total: R$ 350.00]
+- STROGONOFF DE FILÉ MIGNON (FAMILIAR P/2)    [afinidade do dia: R$ 980.00 | score total: R$ 770.00]
+- MIGNON AO MOLHO MADEIRA - INDIVIDUAL    [afinidade do dia: R$ 940.00 | score total: R$ 815.00]
+
+----------------------------------------------------------------------
+TOP 30 CANDIDATOS GERAIS (por score histórico + atual)
+----------------------------------------------------------------------
+1. NHOQUE DA SORTE ( INDIVIDUAL )            R$     1,420.50
+2. PICANHA AO ALHO INDIVIDUAL                R$     1,290.00
+3. FEIJOADA LITRO                            R$     1,185.00
+4. SALMAO COM ALCAPARRAS                     R$     1,045.00
+5. SOPA DE TOMATE 500ML CONGELADO            R$     1,015.00
+6. POTE FRANGO DESFIADO 500ML                R$       980.00
+7. STROGONOFF DE FILÉ MIGNON ( INDIVIDUAL )  R$       960.00
+8. MIGNON COM RISOTOFUNGHI                   R$       920.00
+9. STROGONOFF DE MIGNON ( INDIVIDUAL )       R$       895.00
+10. PROMOÇÃO DE PICANHA ( INDIVIDUAL )        R$       840.00
+11. MIGNON AO MOLHO MADEIRA - INDIVIDUAL      R$       815.00
+12. SOPA DE LEGUMES COM CARNE 500ML  CONGELADO  R$       795.00
+13. STROGONOFF DE FILÉ MIGNON (FAMILIAR P/2)  R$       770.00
+14. SOPA DE LEGUMES ( 500 ML )                R$       760.00
+15. MIGNON COM RISOTO DE QUEIJOS ( FAMILIAR P/2 )  R$       745.00
+16. CHARUTO DE REPOLHO CONGELADO              R$       715.00
+17. PANQUECA DE CARNE (INDIVIDUAL)            R$       710.00
+18. SALADA FIT                                R$       635.00
+19. BOBO DE CAMARAO 500ML  CONGELADO          R$       610.00
+20. CANJA DE GALINHA                          R$       590.00
+21. QUIBE COM QUEIJO 500ML (CONGELADO)        R$       585.00
+22. ESCONDIDINHO DE CARNE ( INDIVIDUAL )      R$       560.00
+23. PARMEGIANA DE MIGNON ( FAMILIAR P/2 )     R$       515.00
+24. CREME DE MILHO 500 ML CONGELADO           R$       490.00
+25. SALADA MISTA ALMOCO                       R$       475.00
+26. POTE DE STROGONOFF DE FRANGO500 ML CONGELADOS  R$       460.00
+27. LASANHA DE BERINJELA (INDIVIDUAL)         R$       445.00
+28. LASANHA DE BERINJELA - CONGELADO          R$       430.00
+29. STROGONOFF DE MIGNON 500 ML CONGELADO     R$       415.00
+30. STROGONOFF DE MIGNON ( FAMILIAR P/2 )     R$       395.00
+
+----------------------------------------------------------------------
+Aviso: Valores e métricas alterados para preservação de dados reais
+e fins ilustrativos.
+======================================================================

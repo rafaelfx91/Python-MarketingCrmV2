@@ -1,0 +1,15 @@
+ID       | Nome                           | Telefone        | Última       | Dias |     R$ total | Fidelidade
+--------------------------------------------------------------------------------------------------------------
+1042     | CARLOS EDUARDO SILVA           | 19991002233.0   | 2026-05-10   |  159 |     4,850.00 | Fiel
+8519     | MARIANA COSTA PEREIRA          | (sem telefone)  | 2026-06-22   |  116 |     4,620.00 | Fiel
+4107     | FERNANDA ALMEIDA SANTOS        | 11998004455.0   | 2026-03-14   |  216 |     4,390.00 | Fiel
+92       | JULIANA OLIVEIRA SOUZA         | 19997006677.0   | 2026-07-08   |  100 |     4,115.50 | Fiel
+6384     | RICARDO MENDES (DOCE)          | (sem telefone)  | 2026-08-02   |   75 |     3,890.00 | Fiel
+2915     | PATRICIA ROCHA LIMA            | 19996008899.0   | 2026-07-28   |   80 |     3,210.40 | Não-fiel
+7741     | BRUNO  RETIRADA 11:00 H        | 19995001122.0   | 2026-06-20   |  118 |     3,105.00 | Fiel
+5128     | CAMILA FERREIRA MARTINS        | 19994003344.0   | 2026-06-01   |  137 |     2,940.00 | Semi-fiel
+3890     | BEATRIZ NOGUEIRA               | (sem telefone)  | 2025-12-27   |  293 |     2,810.00 | Não-fiel
+4402     | RENATA VASCONCELOS             | (sem telefone)  | 2026-05-03   |  166 |     2,650.80 | Semi-fiel
+1964     | GABRIELA RIBEIRO E OUTROS      | 19993005566.0   | 2026-05-09   |  160 |     2,480.00 | Não-fiel
+--------------------------------------------------------------------------------------------------------------
+Aviso: Nomes, contatos e valores alterados para dados fictícios visando a preservação de privacidade.

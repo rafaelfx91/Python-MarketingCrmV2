@@ -1,0 +1,31 @@
+======================================================================
+CAMPANHA DA SEMANA — CLIENTES ATIVOS
+Gerado em: 2026-10-16T20:35:18
+======================================================================
+
+=== DOMINGO 11/10 ===
+
+  MARINA ALMEIDA   (19) 99100-1101
+    ID 9801  |  Ativo (17 dias sem comprar)
+    Favorito dele no cardápio: PICANHA AO ALHO INDIVIDUAL
+    Também gosta: MORANGO CRAVEJADO NO POTE
+    Oferta: aviso simples
+    Mensagem: "Oi Marina! Hoje tem PICANHA AO ALHO INDIVIDUAL. Te espero!"
+
+  DANIEL CARLOS FERREIRA FILHO   (19) 99100-1102
+    ID 9802  |  Ativo (3 dias sem comprar)
+    Favorito dele no cardápio: PICANHA AO ALHO INDIVIDUAL
+    Oferta: aviso simples
+    Mensagem: "Oi Daniel! Hoje tem PICANHA AO ALHO INDIVIDUAL. Te espero!"
+
+  BEATRIZ MARIA COSTA   (19) 99100-1103
+    ID 9803  |  Ativo (17 dias sem comprar)
+    Favorito dele no cardápio: PICANHA AO ALHO INDIVIDUAL
+    Também gosta: BATATA FRITA M
+    Oferta: aviso simples
+    Mensagem: "Oi Beatriz! Hoje tem PICANHA AO ALHO INDIVIDUAL. Te espero!"
+
+----------------------------------------------------------------------
+Aviso: Nomes, telefones e IDs alterados para dados fictícios visando a
+preservação de dados reais e privacidade para publicação.
+----------------------------------------------------------------------
